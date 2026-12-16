@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-172711-8399-LargestPrimeFactorOfPolynomialProductsGrowsSuperlinearly",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ebdca267226f9626d5ff902d5eaa1221e816c52fbc6bbfc50f25f9ec8ef654ac",
+      "source": {
+        "revision": "a3ccca054885b88c05cfc04a4d25ccc82a68b8b8",
+        "path": "README.md",
+        "sha256": "4ce66ffdeecb3d1ca65c47d7f9e75e2eb0836a5164c5c4760c764c9b93680016",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 6, printed p. 217 (PDF p. 23), equation (45), following “Very likely”.",
+        "prior_credit": "Paul Erdős states this prediction in equation (45) in 1965. Erdős's 1952 paper proves the lower bound with the iterated logarithm in the exponent of the logarithmic factor. He announced a stronger exponential-of-a-logarithm bound in 1952 and reported it as equation (44) in 1965, where he says its proof had never been published."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every such $f$, do there exist a real $\\delta>0$ and an integer $N\\ge 1$, both allowed to depend on $f$, such that for every integer $n\\ge N$,\n\n$$F_f(n)>n^{1+\\delta}\\,?$$",
+          "title": "Erdős Problem 976 on a superlinear power bound for the largest prime factor of polynomial products",
+          "value": "This asks whether each irreducible polynomial has a positive power increment above linear growth for the largest prime factor among its initial values."
+        },
+        "zh": {
+          "statement": "对每个这样的 $f$，是否存在可依赖于 $f$ 的实数 $\\delta>0$ 和整数 $N\\ge 1$，使得对每个整数 $n\\ge N$ 都有\n\n$$F_f(n)>n^{1+\\delta}\\,?$$",
+          "title": "埃尔德什问题 976 中多项式值乘积最大素因子的超线性幂下界",
+          "value": "该猜想问的是，对每个不可约多项式，前若干项中出现的最大素因子能否最终超过某个指数严格大于一的幂。"
+        }
+      }
+    }
+  }
 }
